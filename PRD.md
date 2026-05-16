@@ -17,7 +17,7 @@ Stemly is a **single-process open-source app** an Operator runs locally (`docker
 1. As an Operator, I want to clone the repo and run `docker compose up`, so that I have a working Stemly stack on `localhost` without per-OS install pain.
 2. As an Operator, I want to provide my own Gemini and Sarvam API keys via `.env`, so that I am in full control of cost and usage.
 3. As an Operator, I want a documented host-install path (Bun + uv + system deps), so that I can run a fast dev loop without Docker when iterating.
-4. As an Operator, I want to set `EDUVID_MAX_PARALLEL_JOBS`, so that I can use a beefier machine to run multiple Explainers concurrently when I want to.
+4. As an Operator, I want to set `STEMLY_MAX_PARALLEL_JOBS`, so that I can use a beefier machine to run multiple Explainers concurrently when I want to.
 5. As an Author, I want a single Prompt textarea on the home screen, so that I can describe what I want explained without learning any hierarchy.
 6. As an Author, I want a row of curated Example Chips below the textarea, so that I can prefill a known-good Prompt with one click when I have no idea what to type.
 7. As an Author, I want clicking an Example Chip to populate the textarea (not auto-submit), so that I can edit before sending.
@@ -99,7 +99,7 @@ Stemly is a **single-process open-source app** an Operator runs locally (`docker
 - Artifacts on disk at `artifacts/<job_id>/`. Filenames stable: `lesson_plan.json`, `visual_spec.json`, `scene_<idx>.mp4`, `voiceover.<lang>.mp3`, `subtitles.<lang>.srt`, `contact_sheet.jpg`, `final.mp4`.
 
 ### Concurrency
-- In-process job queue. `EDUVID_MAX_PARALLEL_JOBS` env, default `1`. Per-Scene parallelism within a single job is preserved from the experiment.
+- In-process job queue. `STEMLY_MAX_PARALLEL_JOBS` env, default `1`. Per-Scene parallelism within a single job is preserved from the experiment.
 
 ### Job state machine
 States: `queued`, `lesson_plan`, `awaiting_approval`, `visual_spec`, `rendering`, `qa`, `tts`, `muxing`, `done`, `failed`. Transitions are pure functions in `jobs/state.ts`; the queue/orchestrator dispatches side effects against the transition output.
