@@ -1,0 +1,7 @@
+.env
+.venv/
+node_modules/
+dist/
+artifacts/
+__pycache__/
+.DS_Store

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "manimbench_000",
+    "expected_template": "graph_plot",
+    "type": "Intermediate",
+    "prompt": "Create a clear 30-second Manim explanation based on this visual idea: Display 3D axes and a circle. Set the camera orientation to a specific angle. Begin rotating the camera around 3D space of the scene at a fast rate to create an illusion effect of the 3D space. Stop the camera rotation after a quarter turn."
+  },
+  {
+    "id": "manimbench_002",
+    "expected_template": "table_matrix",
+    "type": "Basic",
+    "prompt": "Create a clear 30-second Manim explanation based on this visual idea: Display a 2×2 decimal matrix: \\[ \\left\\{ \\begin{array}{cc} 3.46 & 2.12 \\\\ 33.22 & 12.00 \\\\ \\end{array} \\right\\} \\] Each element is rounded to two decimal places, and the matrix is enclosed in curly braces. It appears on screen without animation."
+  },
+  {
+    "id": "manimbench_003",
+    "expected_template": "shape_transform",
+    "type": "Basic",
+    "prompt": "Create a clear 30-second Manim explanation based on this visual idea: Display a square centered on the screen. Animate the square moving upward over a duration of three seconds. Then pause for one second."
+  },
+  {
+    "id": "manimbench_004",
+    "expected_template": "network_graph",
+    "type": "Intermediate",
+    "prompt": "Create a clear 30-second Manim explanation based on this visual idea: Display a set of coordinate axes with a cosine curve plotted. A yellow square is positioned exactly at the point on the curve where \\( x = \\pi \\), visually marking that location on the graph."
+  },
+  {
+    "id": "manimbench_006",
+    "expected_template": "vector_field",
+    "type": "Basic",
+    "prompt": "Create a clear 30-second Manim explanation based on this visual idea: Display a 3D coordinate system using axes, with a 3D arrow originating from the origin (0, 0, 0) and pointing to the point (2, 2, 2). The arrow is rendered with a smooth resolution, and the camera is set at a 75° vertical angle and a 30° horizontal angle to provide a clear, tilted view of the arrow in 3D space."
+  },
+  {
+    "id": "manimbench_017",
+    "expected_template": "angle_geometry",
+    "type": "Basic",
+    "prompt": "Create a clear 30-second Manim explanation based on this visual idea: Display a row of green quarter-circle arcs, each with a thick stroke and a different cap style (such as butt, round, or square). The arcs are evenly spaced horizontally, and each one is labeled below with the name of its corresponding cap style, helping to visually compare the stroke end variations."
+  },
+  {
+    "id": "manimbench_019",
+    "expected_template": "moving_dot_graph",
+    "type": "Intermediate",
+    "prompt": "Create a clear 30-second Manim explanation based on this visual idea: Display an orange dot at the left end of a horizontal line. As the dot moves smoothly along the line to the right, an orange line dynamically extends from the left endpoint to the moving dot, visually tracing its path in real time similar to a filling progress bar."
+  },
+  {
+    "id": "manimbench_021",
+    "expected_template": "number_line_tracker",
+    "type": "Basic",
+    "prompt": "Create a clear 30-second Manim explanation based on this visual idea: Display two intersecting lines forming an angle at their crossing point. A curved arc marks the angle between them, and a numerical label showing the angle’s value in degrees is placed just above and to the right of the arc."
+  },
+  {
+    "id": "manimbench_022",
+    "expected_template": "three_d_scene",
+    "type": "Intermediate",
+    "prompt": "Create a clear 30-second Manim explanation based on this visual idea: Display 3D axes and a circle. Set the camera orientation to a specific angle. Begin rotating the camera around the scene horizontally at a slow rate. Stop the camera rotation and reset the camera to the original orientation."
+  },
+  {
+    "id": "manimbench_033",
+    "expected_template": "equation_transform",
+    "type": "Basic",
+    "prompt": "Create a clear 30-second Manim explanation based on this visual idea: Display a mathematical expression representing the Taylor series expansion of \\( e^x \\). All instances of the variable \\( x \\) in the equation are colored yellow."
+  }
+]

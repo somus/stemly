@@ -1,0 +1,26 @@
+{
+  "name": "eduvid",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "smoke:pythagorean": "tsx src/smoke-pythagorean.ts",
+    "smoke:pythagorean:spec": "tsx src/smoke-pythagorean-spec.ts",
+    "smoke:spec:batch": "tsx src/smoke-spec-batch.ts",
+    "test:sarvam-tts": "tsx src/sarvam-tts-test.ts",
+    "research:manimbench": "tsx src/analyze-manimbench.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.7.0",
+    "tsx": "^4.22.0",
+    "typescript": "^6.0.3"
+  }
+}
